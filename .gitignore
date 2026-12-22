@@ -1,6 +1,7 @@
 *.mp4
-*.pdf
-*.doc*
-*.ppt*
-*.pkt
+*.mov
+*.avi
+*.mkv
+*报告*.pdf
+*报告*.doc*
 ~$*
