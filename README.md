@@ -2,7 +2,7 @@
 
 用 Cisco Packet Tracer 搭建一张包含内网、边界路由器和外网的模拟网络。可以从 PC4 与 PC5 的跨 VLAN 通信开始，再对比 PC0 与 PC8 分别发起通信时的结果，最后沿 GRE 隧道检查转发路径。
 
-**[观看课程设计讲解视频（B 站）](https://www.bilibili.com/video/BV1uYUDzYEDW/)** · [下载 Packet Tracer 工程](工程文件/分组数据网络综合设计.pkt?raw=true) · [实验截图索引](assets/截图/README.md) · [设计要求与大纲](课件以及要求/综合设计/) · [基础实验 1–7](课件以及要求/基础实验/)
+**[观看课程设计讲解视频（B 站）](https://www.bilibili.com/video/BV17LSpzNEHo/)** · [下载 Packet Tracer 工程](工程文件/分组数据网络综合设计.pkt?raw=true) · [实验截图索引](assets/截图/README.md) · [设计要求与大纲](课件以及要求/综合设计/) · [基础实验 1–7](课件以及要求/基础实验/)
 
 ![全网拓扑与地址规划，点击查看原图](assets/截图/实验截图/00_全网拓扑与地址规划.png)
 
